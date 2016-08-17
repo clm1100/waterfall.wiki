@@ -5,7 +5,7 @@
 ```
 function flow(mh, mv) {//参数mh和mv是定义数据块之间的间距，mh是水平距离，mv是垂直距离 
 
-//##1、计算页面的宽度，计算出页面可放数据块的列数
+//## 1、计算页面的宽度，计算出页面可放数据块的列数
 	var w = document.documentElement.offsetWidth;//计算页面宽度 
 	var ul = document.getElementById("flow-box"); 
 	var li = ul.getElementsByTagName("li"); 
